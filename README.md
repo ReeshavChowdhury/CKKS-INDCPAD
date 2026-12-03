@@ -145,15 +145,3 @@ Listed in the exact order presented in **Appendix B** (`Tables 1–12`) and **Se
 | **Sec. 5.2 / 5.4** | Paired sign-probe `3:1` ratio (`2.98 +/- 0.17`, `2.99 +/- 0.09`) & bottom-decile `2^48` (`500` probes) | `exp_fast_audits e1`, `exp_ex08_sign_decile --n_trials=50` | `alpha_-/alpha_+ = 3.0019 +/- 0.0016`, `0` sign mismatches |
 | **Sec. 5.4 / App. F** | Independent `0xDEAD` seed replication (`8/10`) & fixed-encryption `10^9` ternary PK check | `exp_ex07_repl --n_trials=10 --seed_base=0xDEAD`, `exp_ex17_pk_check` | `8/10` SK (`[0.444, 0.975]`); `0` PK false accepts |
 | **App. G** | Paired `50`-trial runtime baseline (`18.68s`) vs. hybrid (`14.38s`) at `N=8192` | `./build/exp_ex15_hybrid --n_trials=50` | Both `50/50` SK exact |
-
----
-
-## 6. Preparing a Clean Git Commit
-
-The included `.gitignore` excludes `build/`, `logs/`, `*.csv`, `*.log`, and `__pycache__/`:
-```bash
-git init
-git add .
-git status   # verify only source files, CMakeLists.txt, scripts/, figures/, and README.md are staged
-git commit -m "Artifact for New IND-CPA-D Attacks on CKKS and Additive Multiparty CKKS"
-```
