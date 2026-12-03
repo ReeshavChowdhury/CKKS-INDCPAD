@@ -1,0 +1,11 @@
+# Build & generated artifacts (do not commit)
+build/
+logs/
+*.log
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+*.swo
+*~

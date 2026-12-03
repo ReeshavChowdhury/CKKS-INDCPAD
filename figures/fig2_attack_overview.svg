@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="480" viewBox="0 0 1080 480">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="540.00" y="24.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Normalized Query Cost &amp; Multiparty Scaling Across All CKKS Attacks</text>
+<text x="540.00" y="42.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" font-weight="400" fill="#475569" text-anchor="middle">Left: single-party stage breakdown (Queries / N)   |   Right: Attack 3 multiparty scaling across parties P and per-party DP noise σ_party</text>
+<text x="360.00" y="64.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">A. Single-Party Query Cost (Queries / N)</text>
+<line x1="158.00" y1="76.00" x2="158.00" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="158.00" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">0N</text>
+<line x1="221.12" y1="76.00" x2="221.12" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="221.12" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">10N</text>
+<line x1="284.25" y1="76.00" x2="284.25" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="284.25" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">20N</text>
+<line x1="347.38" y1="76.00" x2="347.38" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="347.38" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">30N</text>
+<line x1="410.50" y1="76.00" x2="410.50" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="410.50" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">40N</text>
+<line x1="473.62" y1="76.00" x2="473.62" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="473.62" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">50N</text>
+<line x1="536.75" y1="76.00" x2="536.75" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="536.75" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">60N</text>
+<text x="150.00" y="103.07" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="end">Hybrid (N=4096, R=6)</text>
+<rect x="158.00" y="86.84" width="45.70" height="25.46" fill="#475569" stroke="#ffffff" stroke-width="0.60" />
+<text x="209.70" y="103.07" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#1e293b" text-anchor="start">7.24N (SK 5/5)</text>
+<text x="150.00" y="150.21" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="end">Hybrid (N=8192, R=7)</text>
+<rect x="158.00" y="133.99" width="50.50" height="25.46" fill="#475569" stroke="#ffffff" stroke-width="0.60" />
+<text x="214.50" y="150.21" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#1e293b" text-anchor="start">8.00N (SK 5/5)</text>
+<text x="150.00" y="197.36" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="end">Alg.1 Dyn (N=32768)</text>
+<rect x="158.00" y="181.13" width="56.81" height="25.46" fill="#009E73" stroke="#ffffff" stroke-width="0.60" />
+<text x="220.81" y="197.36" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#1e293b" text-anchor="start">9.00N (SK 1/1)</text>
+<text x="150.00" y="244.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="end">Alg.1 Dyn (N=8192)</text>
+<rect x="158.00" y="228.27" width="82.06" height="25.46" fill="#009E73" stroke="#ffffff" stroke-width="0.60" />
+<text x="246.06" y="244.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#1e293b" text-anchor="start">13.00N (SK 5/5)</text>
+<text x="150.00" y="291.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="end">Alg.1 Dyn (N=4096)</text>
+<rect x="158.00" y="275.41" width="94.69" height="25.46" fill="#009E73" stroke="#ffffff" stroke-width="0.60" />
+<text x="258.69" y="291.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#1e293b" text-anchor="start">15.00N (SK 5/5)</text>
+<text x="150.00" y="338.79" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="end">Alg.2 DP 2^48 (v=1)</text>
+<rect x="158.00" y="322.56" width="30.71" height="25.46" fill="#0072B2" stroke="#ffffff" stroke-width="0.60" />
+<rect x="188.71" y="322.56" width="12.97" height="25.46" fill="#56B4E9" stroke="#ffffff" stroke-width="0.60" />
+<rect x="201.68" y="322.56" width="82.06" height="25.46" fill="#E69F00" stroke="#ffffff" stroke-width="0.60" />
+<rect x="283.75" y="322.56" width="3.16" height="25.46" fill="#CC79A7" stroke="#ffffff" stroke-width="0.60" />
+<text x="292.90" y="338.79" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#1e293b" text-anchor="start">20.42N (SK 2/2)</text>
+<text x="150.00" y="385.93" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="end">Alg.2 DP 2^50 (v=5)</text>
+<rect x="158.00" y="369.70" width="30.58" height="25.46" fill="#0072B2" stroke="#ffffff" stroke-width="0.60" />
+<rect x="188.58" y="369.70" width="12.94" height="25.46" fill="#56B4E9" stroke="#ffffff" stroke-width="0.60" />
+<rect x="201.52" y="369.70" width="233.56" height="25.46" fill="#E69F00" stroke="#ffffff" stroke-width="0.60" />
+<rect x="435.09" y="369.70" width="15.78" height="25.46" fill="#CC79A7" stroke="#ffffff" stroke-width="0.60" />
+<text x="456.87" y="385.93" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#1e293b" text-anchor="start">46.39N (SK 2/2)</text>
+<rect x="158.00" y="76.00" width="404.00" height="330.00" fill="none" stroke="#1e293b" stroke-width="1.20" />
+<text x="360.00" y="458.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a" text-anchor="middle">Total Queries Normalized by Ring Dimension N</text>
+<rect x="402.00" y="84.00" width="152.00" height="108.00" rx="5.00" fill="#ffffff" fill-opacity="0.950" stroke="#cbd5e1" stroke-width="0.90" />
+<rect x="410.00" y="92.00" width="11.00" height="10.00" fill="#475569" />
+<text x="426.00" y="100.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start">Hybrid (Alg.1 + Soft)</text>
+<rect x="410.00" y="108.00" width="11.00" height="10.00" fill="#009E73" />
+<text x="426.00" y="116.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start">Alg.1 Dynamic</text>
+<rect x="410.00" y="124.00" width="11.00" height="10.00" fill="#0072B2" />
+<text x="426.00" y="132.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start">Alg.2 Axis</text>
+<rect x="410.00" y="140.00" width="11.00" height="10.00" fill="#56B4E9" />
+<text x="426.00" y="148.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start">Bracket</text>
+<rect x="410.00" y="156.00" width="11.00" height="10.00" fill="#E69F00" />
+<text x="426.00" y="164.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start">Binary Search B</text>
+<rect x="410.00" y="172.00" width="11.00" height="10.00" fill="#CC79A7" />
+<text x="426.00" y="180.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start">Sign Probe</text>
+<text x="850.00" y="64.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">B. Attack 3 Multiparty CKKS (N = 4096, 100% SK)</text>
+<rect x="894.44" y="76.00" width="157.56" height="330.00" fill="#f8fafc" fill-opacity="0.950" />
+<line x1="894.44" y1="76.00" x2="894.44" y2="406.00" stroke="#cbd5e1" stroke-width="1.00" stroke-dasharray="4,3"/>
+<text x="771.22" y="92.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle">Varying Party Count P</text>
+<text x="973.22" y="92.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle">P=2 DP Noise</text>
+<line x1="648.00" y1="406.00" x2="1052.00" y2="406.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="641.00" y="409.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="end">19.0N</text>
+<line x1="648.00" y1="331.00" x2="1052.00" y2="331.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="641.00" y="334.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="end">19.5N</text>
+<line x1="648.00" y1="256.00" x2="1052.00" y2="256.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="641.00" y="259.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="end">20.0N</text>
+<line x1="648.00" y1="181.00" x2="1052.00" y2="181.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="641.00" y="184.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="end">20.5N</text>
+<line x1="648.00" y1="106.00" x2="1052.00" y2="106.00" stroke="#e2e8f0" stroke-width="0.90"/>
+<text x="641.00" y="109.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="end">21.0N</text>
+<text x="682.00" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="middle">P=2</text>
+<text x="742.81" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="middle">P=3</text>
+<text x="803.63" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="middle">P=4</text>
+<text x="864.44" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="middle">P=5</text>
+<polyline points="682.00,196.00 742.81,239.50 803.63,271.00 864.44,296.50" fill="none" stroke="#0072B2" stroke-width="2.20" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="682.00" cy="196.00" r="4.50" fill="#0072B2" stroke="#ffffff" stroke-width="1.20"/>
+<text x="682.00" y="186.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0072B2" text-anchor="middle">20.40</text>
+<circle cx="742.81" cy="239.50" r="4.50" fill="#0072B2" stroke="#ffffff" stroke-width="1.20"/>
+<text x="742.81" y="229.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0072B2" text-anchor="middle">20.11</text>
+<circle cx="803.63" cy="271.00" r="4.50" fill="#0072B2" stroke="#ffffff" stroke-width="1.20"/>
+<text x="803.63" y="261.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0072B2" text-anchor="middle">19.90</text>
+<circle cx="864.44" cy="296.50" r="4.50" fill="#0072B2" stroke="#ffffff" stroke-width="1.20"/>
+<text x="864.44" y="286.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0072B2" text-anchor="middle">19.73</text>
+<polyline points="682.00,203.50 742.81,238.00 803.63,272.50 864.44,293.50" fill="none" stroke="#D55E00" stroke-width="2.20" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3"/>
+<rect x="677.80" y="199.30" width="8.40" height="8.40" fill="#D55E00" stroke="#ffffff" stroke-width="1.20"/>
+<text x="682.00" y="218.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D55E00" text-anchor="middle">20.35</text>
+<rect x="738.61" y="233.80" width="8.40" height="8.40" fill="#D55E00" stroke="#ffffff" stroke-width="1.20"/>
+<text x="742.81" y="253.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D55E00" text-anchor="middle">20.12</text>
+<rect x="799.43" y="268.30" width="8.40" height="8.40" fill="#D55E00" stroke="#ffffff" stroke-width="1.20"/>
+<text x="803.63" y="287.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D55E00" text-anchor="middle">19.89</text>
+<rect x="860.24" y="289.30" width="8.40" height="8.40" fill="#D55E00" stroke="#ffffff" stroke-width="1.20"/>
+<text x="864.44" y="308.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D55E00" text-anchor="middle">19.75</text>
+<text x="922.44" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">2^25</text>
+<text x="973.22" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">2^35</text>
+<text x="1024.00" y="422.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">2^45</text>
+<polyline points="922.44,203.50 973.22,193.00 1024.00,193.00" fill="none" stroke="#009E73" stroke-width="2.20" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="922.44,197.75 928.19,203.50 922.44,209.25 916.69,203.50" fill="#009E73" stroke="#ffffff" stroke-width="1.20"/>
+<text x="922.44" y="193.50" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#009E73" text-anchor="middle">20.35</text>
+<polygon points="973.22,187.25 978.97,193.00 973.22,198.75 967.47,193.00" fill="#009E73" stroke="#ffffff" stroke-width="1.20"/>
+<text x="973.22" y="183.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#009E73" text-anchor="middle">20.42</text>
+<polygon points="1024.00,187.25 1029.75,193.00 1024.00,198.75 1018.25,193.00" fill="#009E73" stroke="#ffffff" stroke-width="1.20"/>
+<text x="1024.00" y="183.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#009E73" text-anchor="middle">20.42</text>
+<rect x="660.00" y="324.00" width="212.00" height="72.00" rx="5.00" fill="#ffffff" fill-opacity="0.950" stroke="#cbd5e1" stroke-width="0.90" />
+<line x1="670.00" y1="340.00" x2="692.00" y2="340.00" stroke="#0072B2" stroke-width="2.20"/>
+<circle cx="681.00" cy="340.00" r="3.80" fill="#0072B2" stroke="#ffffff" stroke-width="1.20"/>
+<text x="700.00" y="343.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="400" fill="#0f172a" text-anchor="start">Fixed smudging (σ = 2^20)</text>
+<line x1="670.00" y1="360.00" x2="692.00" y2="360.00" stroke="#D55E00" stroke-width="2.20" stroke-dasharray="5,3"/>
+<rect x="677.40" y="356.40" width="7.20" height="7.20" fill="#D55E00" stroke="#ffffff" stroke-width="1.20"/>
+<text x="700.00" y="363.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="400" fill="#0f172a" text-anchor="start">Per-party DP (σ = 2^25)</text>
+<line x1="670.00" y1="380.00" x2="692.00" y2="380.00" stroke="#009E73" stroke-width="2.20"/>
+<polygon points="681.00,375.00 686.00,380.00 681.00,385.00 676.00,380.00" fill="#009E73" stroke="#ffffff" stroke-width="1.20"/>
+<text x="700.00" y="383.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.1" font-weight="400" fill="#0f172a" text-anchor="start">P=2 DP sweep (2^25..2^45)</text>
+<rect x="648.00" y="76.00" width="404.00" height="330.00" fill="none" stroke="#1e293b" stroke-width="1.20" />
+<text x="850.00" y="458.00" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a" text-anchor="middle">Party Count P (left)  &amp;  Per-Party Noise σ_party (right)</text>
+</svg>
