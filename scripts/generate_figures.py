@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate the two publication-grade figures for the paper and reproduction artifact:
+Generate Figure 1 and Figure 2 from experiment outputs:
   1. figures/fig1_dp_tail_curve.{pdf,svg,png}
      DP Flooding Exception-Oracle Misclassification Rate p_r vs. Step r
      (Empirical measurements + 95% Wilson CI vs. Theorem 2 Phi curves).
